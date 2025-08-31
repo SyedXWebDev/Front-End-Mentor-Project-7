@@ -1,0 +1,156 @@
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: hsl(233, 47%, 7%);
+  color: hsl(0, 0%, 100%);
+  margin: 0;
+}
+
+/* Card container */
+.card {
+  display: flex;
+  max-width: 900px;
+  width: 90%;
+  background-color: hsl(244, 38%, 16%);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+/* Content section */
+.content {
+  flex: 1;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.heading {
+  margin-bottom: 20px;
+}
+
+.heading h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  margin-bottom: 15px;
+}
+
+.heading h1 .highlight {
+  color: hsl(277, 64%, 61%);
+}
+
+.heading p {
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: hsl(0, 0%, 70%);
+}
+
+/* Stats section */
+.stats {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+
+.stat-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
+}
+
+.stat-number {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.stat-label {
+  font-size: 0.75rem;
+  color: hsl(0, 0%, 60%);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* Image section */
+.image-container {
+  flex: 1;
+  position: relative;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.image-container::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: hsl(277, 64%, 61%);
+  opacity: 0.5;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .card {
+    flex-direction: column-reverse;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+  }
+
+  .content {
+    padding: 30px;
+  }
+
+  .heading h1 {
+    font-size: 1.5rem;
+  }
+
+  .stats {
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 20px;
+  }
+
+  .image-container {
+    width: 100%;
+    height: 250px;
+  }
+}
+
+@media (max-width: 375px) {
+  .content {
+    padding: 20px;
+  }
+
+  .heading h1 {
+    font-size: 1.25rem;
+  }
+
+  .heading p {
+    font-size: 0.75rem;
+  }
+
+  .stat-number {
+    font-size: 1rem;
+  }
+
+  .stat-label {
+    font-size: 0.625rem;
+  }
+}
